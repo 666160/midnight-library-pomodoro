@@ -1,0 +1,25 @@
+:root {
+  --bg-deep: #0f0d18;
+  --bg-mid: #16122a;
+  --bg-light: #1a1525;
+  --accent: #e8c97a;
+  --accent-dim: rgba(232, 201, 122, 0.6);
+  --text: #f0e6d8;
+  --text-dim: rgba(255, 255, 255, 0.6);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100vh;
+  background: var(--bg-deep);
+  color: var(--text);
+}
+
+#app {
+  min-height: 100vh;
+}
